@@ -1,7 +1,7 @@
 {
   "id": "select-background",
   "name": "Select Background",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A one-click mask component for everything but the photo's main subject, found on your computer by a model that follows fine edges closely. Fine-tune it with Edge and Feather.",
   "author": "Anthony Reimche",
   "main": "dist/index.js",
@@ -11,6 +11,7 @@
   "repository": "anthonyreimche/Select-Background",
   "worksWith": ["anthonyreimche/masking"],
   "minAppVersion": "3.2.11",
+  "ai": "local",
   "permissions": {
     "network": [
       "https://huggingface.co",
