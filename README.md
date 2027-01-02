@@ -13,6 +13,8 @@ The subject is found on your computer, by a model that runs on your graphics car
    - **Edge** grows (right) or shrinks (left) the selection's outline: to the right the background reaches further into the subject's edge.
    - **Feather** softens its edge.
 
+![Select Background takes everything but an ostrich in front of a fence, and the mask's Exposure darkens only what is behind the bird.](media/clip-fence.webp)
+
 Add, subtract and intersect it with Masking's other components as usual: the background with a brush taking back a hand it caught, say.
 
 ## Things to know
